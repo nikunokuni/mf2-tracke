@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mf2-tracker-v3';
+const CACHE_NAME = 'mf2-tracker-v4';
 
 self.addEventListener('install', e => {
   self.skipWaiting();
