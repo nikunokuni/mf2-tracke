@@ -1,21 +1,22 @@
 {
-  "name": "モンスターファーム2 技の使い込みトラッカー",
-  "short_name": "MF2 使い込み",
-  "description": "モンスターファーム2の技の使い込み進捗を管理するアプリ",
+  "name": "モンファーのおとも",
+  "short_name": "モンファー",
+  "description": "モンスターファーム2の技の使い込みと育成計算をまとめて管理できるアプリ",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#f5f5f5",
-  "theme_color": "#378ADD",
+  "theme_color": "#378add",
   "lang": "ja",
   "icons": [
     {
-      "src": "icon-192.svg",
+      "src": "assets/icon-192.svg",
       "sizes": "192x192",
       "type": "image/svg+xml",
       "purpose": "any maskable"
     },
     {
-      "src": "icon-512.svg",
+      "src": "assets/icon-512.svg",
       "sizes": "512x512",
       "type": "image/svg+xml",
       "purpose": "any maskable"
